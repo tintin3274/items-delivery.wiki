@@ -19,5 +19,5 @@
   * Import Export Page
     * As a user, I can check import and export date.
     * As a user, I want to check which order come from this export.
-* burndown charts
-[burndown charts and more info in Azure.devops](https://dev.azure.com/jittinji/Items%20Delivery/_dashboards/dashboard/14d4256d-95a7-4cd9-89ad-c9f8c19c7f45)
+* Burndown Chart  
+[Burndown Chart and More information in Azure DevOps](https://dev.azure.com/jittinji/Items%20Delivery/_dashboards/dashboard/14d4256d-95a7-4cd9-89ad-c9f8c19c7f45)
