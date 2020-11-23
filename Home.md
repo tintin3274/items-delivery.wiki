@@ -1,8 +1,8 @@
 ## Welcome to the items-delivery wiki!
-***
 **Product:**
 * UI flows
 ![UIflows](https://github.com/tintin3274/items-delivery/blob/master/UIflows.png)
+***
 **process:**
 * User stories
   * Home Page
