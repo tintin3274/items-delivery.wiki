@@ -4,7 +4,7 @@
 ![UIflows](https://github.com/tintin3274/items-delivery/blob/master/UIflows.png)
 ***
 **Process:**
-* User stories
+* User Stories
   * Home Page
     * As a user, I want to know time remaining of each orders.
     * As a user, I can check due date of order and commit date.
