@@ -3,7 +3,7 @@
 * UI flows
 ![UIflows](https://github.com/tintin3274/items-delivery/blob/master/UIflows.png)
 ***
-**process:**
+**Process:**
 * User stories
   * Home Page
     * As a user, I want to know time remaining of each orders.
